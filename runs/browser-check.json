@@ -1,0 +1,33 @@
+{
+  "iteration": 0,
+  "url": "https://hark-media-prod.s3.us-west-2.amazonaws.com/sessions/f09e4ee2-ee1a-4349-b7e1-d13a75ba0e3b/artifacts/45bdf104-c99/website/index.html?X-Amz-Algorithm=AWS4-HMAC-SHA256\u0026X-Amz-Checksum-Mode=ENABLED\u0026X-Amz-Credential=ASIAYDK6IPIW3RBQE7WC%2F20270101%2Fus-west-2%2Fs3%2Faws4_request\u0026X-Amz-Date=20270101T081045Z\u0026X-Amz-Expires=900\u0026X-Amz-Security-Token=IQoJb3JpZ2luX2VjEFAaCXVzLXdlc3QtMiJHMEUCIFRI9fvc67FiA3MV9yhv5vRkclAadPHC16eoEZe5hNBqAiEAq7l32DrvL%2Fok4tfnre912X%2FUfpulFj6pd1UxKC9Ac44q8wQIGRAAGgw1NTY5MzI4MjM1OTciDG59GmkJYZ3B%2FDTjdirQBBJwGQRDQ6MOdK%2F00lBxply7gJoYKqdBA8CPLwcVLzfaiWlXhEKPZdLXGa6vy6CXSYJ%2Bn6ALft%2BVEwMdZmqtYLh7jv0ekL9hxjGWvmGAG6BIKzm1LDWfOo1rQaFckX2ZwGjbS9UqG%2B6mFgp6o8JwlF2yAEINDJB8EEMrox4zZ5HWvf%2BYa%2FX16FocGggbkFaf6FhtwXKbLYDuMPiPJKa%2BCJbigp0SYOVtpg6UacjE33R2937bHMKpcGXJYBDX%2FIWORwFb8hKR0xe0Xb%2BcSxv%2B2JsXAY1%2FqLzeEoIQjOVbmFy2pZiNwRO1vYEU26YetsBx83rRFZ3SnHpkJ4ooRezETBLiEk2m6hyo8AXzMYT6OWWc%2BfIOOfJjWVcKQQ5kD2BoIp1C%2BdI475eeFSLCrGO%2BUf5c6iNPZM3IpFIo38iYdBAnqwyBcK3w4xA8TRfjgaGmalSUyEZrS5sLFtCD7eOPQruOQpWccxU8oZgtmd2s0lfIacl6hCT8StxUQc60xzAs3ly8IHEhajQuTahv%2BP3h7JqUabak4BvdNaQYtI3AjGHRhUDv%2Bi%2BZfgCVs5Ob3DCYkn6k1fXFllzSSjJ2D01%2F%2BKUHZv21IVPz5Ww5sQ3sHCuEIGUeZH9nLaYhbYaibJI5i%2B8PQGu0xLZAbs9Sna%2B4QEdwAwXeXDocMqKxblA1AFNOb6t8FkVZ7nijzMRp1XsVLNwQ8HPVOaSZnYVtjbenGw5h7bh3Q%2Br2OEh669gNJgzbPpsvYqvBHaaqUwwHmyzcuQqT6EsqzHAqjjl2h%2B%2Fq4h0wo7vd2QY6mAHjbc47TMDtmGmnzDl778KlUL0MSu7k1WEzScqPhkBcZjDt9v9DFU3fjjXpOJBEs6kq2Y%2FOTuQHHnNxCeDSnjcgsZfYQfvAWePmEyFsIOVe53UzsavauXvqrY0A%2B7AKEp%2Bs2LFObjIS0lX%2Fd6cwkrBkpwWYtenIFy9WjAGbQLrKeludGQuvSLYbYo5Pjv9rxSmtfEyOJt53Sg%3D%3D\u0026X-Amz-SignedHeaders=host\u0026x-id=GetObject\u0026X-Amz-Signature=0f63cd1da358ced9fbd262ef7aea7f7037b54d9a1a0e08050fdafda8e1fe0be4",
+  "viewports": [
+    {
+      "width": 375,
+      "height": 667,
+      "dead_buttons": [
+        {
+          "selector": "div.x-inner \u003e ul.x-mag-grid \u003e li.x-panel.x-mag-card \u003e button.x-btn",
+          "text": "خواندن مقاله",
+          "reason": "no_effect"
+        }
+      ]
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "buttons_skipped": true
+    },
+    {
+      "width": 1280,
+      "height": 800,
+      "dead_buttons": [
+        {
+          "selector": "div.x-inner \u003e ul.x-mag-grid \u003e li.x-panel.x-mag-card \u003e button.x-btn",
+          "text": "خواندن مقاله",
+          "reason": "no_effect"
+        }
+      ]
+    }
+  ]
+}
